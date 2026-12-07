@@ -9,6 +9,9 @@
 from langgraph_executor.aegra_agents.analyst_agent.graph import (
     graph as analyst_agent_graph,
 )
+from langgraph_executor.aegra_agents.analyst_agent_sql.graph import (
+    graph as analyst_agent_sql_graph,
+)
 from langgraph_executor.aegra_agents.analytic_orchestrator_v4.graph import (
     graph as analytic_orchestrator_v4_graph,
 )
@@ -39,6 +42,7 @@ from langgraph_executor.aegra_agents.wiki_ingest.graph import (
 
 __all__ = [
     "analyst_agent_graph",
+    "analyst_agent_sql_graph",
     "analytic_orchestrator_v4_graph",
     "doc_manager_graph",
     "easyrag_graph",
